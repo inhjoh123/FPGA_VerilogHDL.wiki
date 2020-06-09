@@ -1,3 +1,4 @@
+[설계과정전반](https://m.blog.naver.com/PostView.nhn?blogId=jinsoo91zz&logNo=220417094661&proxyReferer=https:%2F%2Fwww.google.com%2F)   
 **systhesis**   
 **timing Verification!**   
 **Intergrated Circuit**   
